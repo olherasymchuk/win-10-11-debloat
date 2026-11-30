@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p image
           cp -r Assets Config Regfiles Schemas Scripts Tools Run.bat Win11Debloat.ps1 LICENSE README.md image/
-          genisoimage -o win-10-11-debloat.iso -V "Win 10/11 debloat" -J -r image/
+          genisoimage -o win-10-11-debloat.iso -V "Windows Debloat" -J -joliet-long -r -udf image/
 
       - name: Delete existing tag if it exists
         run: git push --delete origin latest-iso || true
@@ -31,6 +31,6 @@ jobs:
         with:
           tag_name: latest-iso
           name: Latest Win 10/11 debloat ISO
-          body: "Автоматично зібраний ISO-образ з останніми змінами (коміт ${{ github.sha }})."
+          body: "Automatically built ISO image with the latest changes (commit ${{ github.sha }})."
           files: win-10-11-debloat.iso
           make_latest: true
