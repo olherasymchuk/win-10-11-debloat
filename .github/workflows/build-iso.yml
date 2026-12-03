@@ -20,7 +20,7 @@ jobs:
       - name: Create ISO image
         run: |
           mkdir -p image
-          cp -r Assets Config Regfiles Schemas Scripts Tools Run.bat Win11Debloat.ps1 LICENSE README.md image/
+          cp -r Assets Config Regfiles Schemas Scripts Tools Run.bat Win11Debloat.ps1 win-*.json LICENSE README.md image/
           genisoimage -o win-10-11-debloat.iso -V "Windows Debloat" -J -joliet-long -r -udf image/
 
       - name: Delete existing tag if it exists
