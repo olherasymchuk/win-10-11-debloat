@@ -1,0 +1,135 @@
+{
+    "Deployment":  [
+                       {
+                           "Value":  2,
+                           "Name":  "UserSelectionIndex"
+                       },
+                       {
+                           "Value":  0,
+                           "Name":  "AppRemovalScopeIndex"
+                       },
+                       {
+                           "Value":  false,
+                           "Name":  "CreateRestorePoint"
+                       },
+                       {
+                           "Value":  true,
+                           "Name":  "SkipRegistryBackup"
+                       },
+                       {
+                           "Value":  true,
+                           "Name":  "RestartExplorer"
+                       }
+                   ],
+    "Tweaks":  [
+                   {
+                       "Value":  true,
+                       "Name":  "DisableDeviceAutoAppDownload"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "HideChat"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableTelemetry"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "ShowHiddenFolders"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableLockscreenTips"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "HideShare"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableTransparency"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableDeliveryOptimization"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "Hide3dObjects"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableDriverUpdates"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableGameBarIntegration"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "HideMusic"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableSuggestions"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "ShowKnownFileExt"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "HideOnedrive"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "HideGiveAccessTo"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableDVR"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableDesktopSpotlight"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "HideIncludeInLibrary"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableFindMyDevice"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableUpdateASAP"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableBing"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "ExplorerToThisPC"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableEdgeAds"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableLocationServices"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableWidgets"
+                   },
+                   {
+                       "Value":  true,
+                       "Name":  "DisableAnimations"
+                   }
+               ],
+    "Version":  "1.0"
+}
